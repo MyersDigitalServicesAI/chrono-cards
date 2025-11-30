@@ -1,0 +1,5 @@
+{
+  "name": "Chrono Cards - Dev Portal",
+  "description": "Internal development hub for Chrono Cards, containing the GDD, Unity Architecture, Backend Infrastructure, and Product Strategy packages.",
+  "requestFramePermissions": []
+}
